@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/db.php';
 require_once __DIR__ . '/helpers.php';
@@ -24,7 +23,6 @@ if ($status === 'saved') {
 require __DIR__ . '/header.php';
 ?>
 
-<h3 class="mb-3">Senarai Kategori</h3>
 
 <?php if ($message !== ''): ?>
     <div class="alert alert-info">

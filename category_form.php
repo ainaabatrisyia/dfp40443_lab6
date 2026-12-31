@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/db.php';
 require_once __DIR__ . '/helpers.php';
@@ -60,7 +59,6 @@ $title = $id > 0 ? 'Kemas Kini Kategori' : 'Tambah Kategori';
 require __DIR__ . '/header.php';
 ?>
 
-<h3 class="mb-3"><?= escape($title) ?></h3>
 
 <?php if ($error !== ''): ?>
     <p class="alert alert-danger">
