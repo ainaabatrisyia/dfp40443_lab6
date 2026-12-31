@@ -1,4 +1,5 @@
 <?php 
+
 /** Papar teks dengan selamat | Display text safely */ 
 function escape(string|int|null $text): string 
 { 
